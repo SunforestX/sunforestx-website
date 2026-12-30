@@ -1,0 +1,35 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Figtree", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Fraunces", ui-serif, Georgia, serif;
+  --color-paper: #efe6d6;
+  --color-foam: #e4f0ee;
+  --color-warm: #f6edd4;
+  --color-ink: #14201f;
+  --color-muted: #5a6a67;
+  --color-line: #d5ddd9;
+  --color-teal: #0e5c58;
+  --color-teal-deep: #083532;
+  --color-gold: #6f5412;
+  --color-gold-soft: #f4e7c4;
+  --color-card: #fffcf8;
+}
+
+@layer base {
+  html {
+    -webkit-font-smoothing: antialiased;
+  }
+  button:not(:disabled),
+  [role="button"]:not(:disabled) {
+    cursor: pointer;
+  }
+}
+
+main img {
+  width: 100%;
+  max-width: 100%;
+  height: auto;
+  aspect-ratio: auto;
+  object-fit: contain;
+}

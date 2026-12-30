@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" role="img" aria-label="SunforestX">
+  <rect width="32" height="32" rx="7" fill="#0E5C58"/>
+  <g fill="#B8922A">
+    <rect x="13.6" y="5.8" width="4.8" height="20.4" rx="1.4" transform="rotate(32 16 16)"/>
+    <rect x="13.6" y="5.8" width="4.8" height="20.4" rx="1.4" transform="rotate(-32 16 16)"/>
+  </g>
+</svg>
